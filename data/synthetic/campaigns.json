@@ -1,0 +1,29 @@
+[
+  {
+    "campaign_id": "NS-US-SEARCH-01",
+    "name": "Northstar US Search Core",
+    "market": "US",
+    "channel": "search",
+    "currency": "USD",
+    "daily_budget": "1000.00",
+    "data_as_of": "2026-12-23T12:00:00Z"
+  },
+  {
+    "campaign_id": "NS-US-SOCIAL-02",
+    "name": "Northstar US Social Discovery",
+    "market": "US",
+    "channel": "social",
+    "currency": "USD",
+    "daily_budget": "800.00",
+    "data_as_of": "2026-12-23T12:00:00Z"
+  },
+  {
+    "campaign_id": "NS-US-VIDEO-03",
+    "name": "Northstar US Video Test",
+    "market": "US",
+    "channel": "video",
+    "currency": "USD",
+    "daily_budget": "500.00",
+    "data_as_of": "2026-12-23T12:00:00Z"
+  }
+]

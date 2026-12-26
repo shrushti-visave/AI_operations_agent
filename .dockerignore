@@ -1,0 +1,13 @@
+.git
+.env
+.env.*
+!.env.example
+.deps
+.tmp
+.state
+.pytest_cache
+__pycache__
+*.py[cod]
+*.egg-info
+reports
+02_autonomous_operations_agent_blueprint.pdf

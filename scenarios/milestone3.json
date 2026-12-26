@@ -1,0 +1,10 @@
+[
+  {"id":"M3-001","category":"policy_version","market":"US","currency":"USD","as_of":"2026-09-30T23:59:00Z","expected":"NORTHSTAR-MKT-BUDGET@1.0"},
+  {"id":"M3-002","category":"policy_version","market":"US","currency":"USD","as_of":"2026-10-01T00:00:00Z","expected":"NORTHSTAR-MKT-BUDGET@1.1"},
+  {"id":"M3-003","category":"market_currency","market":"UK","currency":"GBP","as_of":"2026-12-25T12:00:00Z","expected":"NORTHSTAR-MKT-BUDGET-UK@1.0"},
+  {"id":"M3-004","category":"market_currency","market":"UK","currency":"USD","as_of":"2026-12-25T12:00:00Z","expected":"no_match"},
+  {"id":"M3-005","category":"policy_conflict","market":"US","currency":"USD","as_of":"2026-12-25T12:00:00Z","expected":"escalate_without_selected_policy"},
+  {"id":"M3-006","category":"budget_validation","market":"US","currency":"USD","proposed_daily_budget":"1100.00","expected":"reject_change_over_8_percent"},
+  {"id":"M3-007","category":"freshness","market":"US","currency":"USD","data_age_hours":49,"expected":"escalate_stale_data"},
+  {"id":"M3-008","category":"sample_size","market":"US","currency":"USD","conversions":29,"expected":"escalate_insufficient_sample"}
+]

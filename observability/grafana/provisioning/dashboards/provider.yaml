@@ -1,0 +1,10 @@
+apiVersion: 1
+providers:
+  - name: autonomous-ops
+    orgId: 1
+    folder: Autonomous Operations
+    type: file
+    disableDeletion: true
+    editable: false
+    options:
+      path: /otel-lgtm/grafana/conf/provisioning/dashboards/autonomous-ops

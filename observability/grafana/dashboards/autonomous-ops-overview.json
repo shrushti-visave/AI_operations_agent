@@ -1,0 +1,44 @@
+{
+  "id": null,
+  "uid": "autonomous-ops-overview",
+  "title": "Autonomous Operations Overview",
+  "tags": ["autonomous-ops", "synthetic"],
+  "timezone": "browser",
+  "schemaVersion": 41,
+  "version": 1,
+  "refresh": "10s",
+  "time": {"from": "now-1h", "to": "now"},
+  "panels": [
+    {
+      "id": 1,
+      "type": "timeseries",
+      "title": "HTTP request rate",
+      "gridPos": {"h": 8, "w": 12, "x": 0, "y": 0},
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [{"refId": "A", "expr": "sum(rate(http_server_request_duration_seconds_count{service_name=\"autonomous-ops-agent\"}[5m]))", "legendFormat": "requests / second"}]
+    },
+    {
+      "id": 2,
+      "type": "timeseries",
+      "title": "HTTP p95 request duration",
+      "gridPos": {"h": 8, "w": 12, "x": 12, "y": 0},
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [{"refId": "A", "expr": "histogram_quantile(0.95, sum by (le) (rate(http_server_request_duration_seconds_bucket{service_name=\"autonomous-ops-agent\"}[5m])))", "legendFormat": "p95 seconds"}]
+    },
+    {
+      "id": 3,
+      "type": "timeseries",
+      "title": "HTTP 5xx rate",
+      "gridPos": {"h": 8, "w": 12, "x": 0, "y": 8},
+      "datasource": {"type": "prometheus", "uid": "prometheus"},
+      "targets": [{"refId": "A", "expr": "sum(rate(http_server_request_duration_seconds_count{service_name=\"autonomous-ops-agent\",http_response_status_code=~\"5..\"}[5m]))", "legendFormat": "5xx / second"}]
+    },
+    {
+      "id": 4,
+      "type": "text",
+      "title": "Trace review",
+      "gridPos": {"h": 8, "w": 12, "x": 12, "y": 8},
+      "options": {"mode": "markdown", "content": "Use Grafana **Explore → Tempo** to inspect request traces. Requests contain only synthetic campaign data. Do not add bearer tokens, request bodies, or user identifiers as span attributes."}
+    }
+  ]
+}

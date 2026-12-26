@@ -1,0 +1,17 @@
+{
+  "policy_id": "NORTHSTAR-MKT-BUDGET",
+  "version": "1.0",
+  "effective_from": "2026-01-01T00:00:00Z",
+  "effective_until": "2026-10-01T00:00:00Z",
+  "source_ref": "policies/northstar_v1.json",
+  "max_change_percent": "10.00",
+  "max_daily_budget": "25000.00",
+  "currency": "USD",
+  "minimum_conversions": 30,
+  "max_data_age_hours": 48,
+  "approval_ttl_hours": 24,
+  "approval_roles": ["marketing_manager", "finance_approver"],
+  "requires_human_approval": true,
+  "markets": ["US"],
+  "note": "Fictional synthetic project policy. Local currency limits must be added before using non-USD campaign examples."
+}
